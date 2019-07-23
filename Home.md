@@ -127,6 +127,8 @@ private void getStarredRepos(String username) {
 ### Run the App
 Running the app should present a screen with an input box to enter a GitHub username. Searching should then present the list of all starred repos.
 
+For Tutorial on **RxJava-Android** Click [here](https://github.com/manishkaushik900/Rx-Java-Android-Tutorials/blob/master/RxJava-Android-%20101.pdf).
+
 
 
 
